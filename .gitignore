@@ -1,0 +1,29 @@
+# Fichiers Python compilés
+*.pyc
+*.pyo
+__pycache__/
+
+# Fichiers de base de données
+*.db
+*.sqlite3
+
+# Fichiers de logs
+*.log
+
+# Fichiers systèmes
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dossiers d'IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de configuration locaux
+*.local
+.env
+
+# Dossiers de données Odoo
+/odoo-data/
