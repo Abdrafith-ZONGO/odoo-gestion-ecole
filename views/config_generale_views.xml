@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Vue formulaire -->
+    <record id="view_config_generale_form" model="ir.ui.view">
+        <field name="name">Paramètres généraux</field>
+        <field name="model">gestion_ecole.config_generale</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group string="Informations de l'école">
+                        <group>
+                            <field name="nom_ecole" required="1"/>
+                            <field name="slogan"/>
+                            <field name="logo" widget="image"/>
+                        </group>
+                        <group>
+                            <field name="adresse" widget="text"/>
+                            <field name="telephone"/>
+                            <field name="fax"/>
+                            <field name="email" widget="email"/>
+                            <field name="site_web" widget="url"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action fenêtre -->
+    <record id="action_config_generale" model="ir.actions.act_window">
+        <field name="name">Paramètres généraux</field>
+        <field name="res_model">gestion_ecole.config_generale</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_config_generale_form"/>
+        <field name="target">current</field>
+    </record>
+</odoo>

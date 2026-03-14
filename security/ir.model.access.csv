@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_gestion_ecole_eleve,Accès Élève,model_gestion_ecole_eleve,base.group_user,1,1,1,1
+access_gestion_ecole_examen,Accès Examen,model_gestion_ecole_examen,base.group_user,1,1,1,1
+access_gestion_ecole_administration,Accès Administration,model_gestion_ecole_administration,base.group_user,1,1,1,1
+access_gestion_ecole_finance,Accès Finance,model_gestion_ecole_finance,base.group_user,1,1,1,1
+access_gestion_ecole_configuration,Accès Configuration,model_gestion_ecole_configuration,base.group_user,1,1,1,1
+access_gestion_ecole_classe,Accès Classe,model_gestion_ecole_classe,base.group_user,1,1,1,1
+access_gestion_ecole_parent,Accès Parent,model_gestion_ecole_parent,base.group_user,1,1,1,1
+access_gestion_ecole_accueil,Accès Accueil,model_gestion_ecole_accueil,base.group_user,1,1,1,1
+access_gestion_ecole_config_generale,Accès Configuration générale,model_gestion_ecole_config_generale,base.group_user,1,1,1,1
+access_gestion_ecole_professeur,Accès Professeur,model_gestion_ecole_professeur,base.group_user,1,1,1,1
+access_gestion_ecole_matiere,Accès Matière,model_gestion_ecole_matiere,base.group_user,1,1,1,1
+access_gestion_ecole_note,Accès Note,model_gestion_ecole_note,base.group_user,1,1,1,1

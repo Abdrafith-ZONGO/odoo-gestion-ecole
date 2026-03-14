@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- Menu racine (UN SEUL) -->
+    <menuitem id="menu_gestion_ecole_root" 
+              name="Gestion d'école"
+              sequence="10"
+              action="action_gestion_ecole_accueil"/>
+
+    <!-- SOUS-MENU ÉLÈVES -->
+    <menuitem id="main_menu_eleve" 
+              name="Élèves" 
+              parent="menu_gestion_ecole_root"
+              sequence="20"/>
+
+    <menuitem id="menu_eleve" 
+              name="Liste des élèves" 
+              parent="main_menu_eleve"
+              action="action_eleve"   
+              sequence="10"/>             
+
+    <menuitem id="menu_parents" 
+              name="Parents" 
+              parent="main_menu_eleve"
+              action="action_parent"   
+              sequence="20"/>
+
+    <!-- SOUS-MENU SCOLAIRE (À AJOUTER) -->
+    <menuitem id="main_menu_scolaire" 
+              name="Scolaire" 
+              parent="menu_gestion_ecole_root"
+              sequence="30"/>
+
+    <menuitem id="menu_classes" 
+              name="Classes" 
+              parent="main_menu_scolaire"
+              action="action_classe"   
+              sequence="10"/>
+
+    <menuitem id="menu_professeurs" 
+              name="Professeurs" 
+              parent="main_menu_scolaire"
+              action="action_professeur"   
+              sequence="20"/>
+
+    <menuitem id="menu_examen_test" 
+              name="Examens" 
+              parent="main_menu_scolaire"
+              action="action_examen"
+              sequence="30"/>
+    
+    <!-- SOUS-MENU FINANCE -->
+    <menuitem id="menu_finance" 
+              name="Finance" 
+              parent="menu_gestion_ecole_root"
+              action="action_finance"   
+              sequence="40"/>
+    
+    <!-- SOUS-MENU ADMINISTRATION -->
+    <menuitem id="menu_administration" 
+              name="Administration" 
+              parent="menu_gestion_ecole_root"
+              action="action_administration"   
+              sequence="50"/>
+    
+    <!-- SOUS-MENU CONFIGURATION -->
+    <menuitem id="main_menu_configuration" 
+              name="Configuration" 
+              parent="menu_gestion_ecole_root"
+              sequence="60"/>
+
+    <menuitem id="menu_classes_config" 
+              name="Configuration de Classes" 
+              parent="main_menu_configuration"
+              action="action_classe"   
+              sequence="10"/>  
+
+    <menuitem id="menu_configuration_general" 
+              name="Paramètres généraux" 
+              parent="main_menu_configuration"
+              action="action_config_generale"   
+              sequence="20"/>
+
+  <menuitem id="menu_matieres" 
+            name="Matières" 
+            parent="main_menu_scolaire"
+            action="action_matiere"   
+            sequence="15"/>   
+
+<menuitem id="menu_notes" 
+          name="Notes" 
+          parent="main_menu_scolaire"
+          action="action_note"   
+          sequence="30"/>          
+  </data>
+</odoo>

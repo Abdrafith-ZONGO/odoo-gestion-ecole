@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Action fenêtre -->
+    <record id="action_note" model="ir.actions.act_window">
+        <field name="name">Notes</field>
+        <field name="res_model">gestion_ecole.note</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    
+    <!-- Vue liste -->
+    <record id="view_note_list" model="ir.ui.view">
+        <field name="name">Liste notes</field>
+        <field name="model">gestion_ecole.note</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="classe_id"/>
+                <field name="matiere_id"/>
+                <field name="examen_id"/>
+                <field name="eleve_id"/>
+                <field name="note"/>
+                <field name="appreciation"/>
+            </list>
+        </field>
+    </record>
+    
+    <!-- Vue formulaire -->
+    <record id="view_note_form" model="ir.ui.view">
+        <field name="name">Formulaire note</field>
+        <field name="model">gestion_ecole.note</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group string="1. Sélectionnez la classe">
+                            <field name="classe_id" options="{'no_create': True}"/>
+                        </group>
+                    </group>
+                    
+                    <group string="2. Sélectionnez la matière" 
+                           invisible="not classe_id">
+                        <field name="matiere_id" options="{'no_create': True}"/>
+                    </group>
+                    
+                    <group string="3. Sélectionnez l'examen"
+                           invisible="not matiere_id">
+                        <field name="examen_id" required="1" options="{'no_create': True}"/>
+                        <field name="date" readonly="1"/>
+                    </group>
+                    
+                    <group string="4. Saisissez la note"
+                           invisible="not examen_id">
+                        <field name="eleve_id" required="1" options="{'no_create': True}"/>
+                        <field name="note" required="1"/>
+                        <field name="appreciation" placeholder="Appréciation..."/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

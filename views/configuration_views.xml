@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <record id="action_configuration" model="ir.actions.act_window">
+      <field name="name">Configuration</field>
+      <field name="res_model">gestion_ecole.configuration</field>
+      <field name="view_mode">list,form</field>
+    </record>
+    
+    <record id="view_configuration_list" model="ir.ui.view">
+      <field name="name">Liste configuration</field>
+      <field name="model">gestion_ecole.configuration</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name" string="Paramètre"/>
+          <field name="valeur" string="Valeur"/>
+        </list>
+      </field>
+    </record>
+    
+    <record id="view_configuration_form" model="ir.ui.view">
+      <field name="name">Formulaire configuration</field>
+      <field name="model">gestion_ecole.configuration</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <group>
+              <field name="name"/>
+              <field name="valeur"/>
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+    
+    <!-- <menuitem id="menu_configuration_list" 
+              name="Configuration"
+              parent="menu_configuration" 
+              action="action_configuration"/> -->
+  </data>
+</odoo>

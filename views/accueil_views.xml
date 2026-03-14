@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_gestion_ecole_accueil" model="ir.ui.view">
+        <field name="name">Accueil</field>
+        <field name="model">gestion_ecole.accueil</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <h1>Bienvenue dans Gestion d'École</h1>
+                    </group>
+                    <group>
+                        <p>Utilisez les menus ci-dessus pour gérer :</p>
+                        <ul>
+                            <li>Élèves et Parents</li>
+                            <li>Classes et Examens</li>
+                            <li>Finance et Administration</li>
+                        </ul>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- 2. ENSUITE l'action qui référence la vue -->
+    <record id="action_gestion_ecole_accueil" model="ir.actions.act_window">
+        <field name="name">Accueil</field>
+        <field name="res_model">gestion_ecole.accueil</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_gestion_ecole_accueil"/>
+        <field name="target">current</field>
+    </record>
+</odoo>
